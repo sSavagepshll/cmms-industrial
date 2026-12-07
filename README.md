@@ -195,3 +195,8 @@ Antes de usar em ambiente real:
 ├── docs/             # Documentação técnica
 └── docker-compose.yml
 ```
+
+
+## Ferramentas de IA
+
+Projeto de Guilherme dos Anjos Luz, desenvolvido com apoio de Claude, Google Gemini e Antigravity.
