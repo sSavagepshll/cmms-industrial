@@ -48,7 +48,7 @@ Sistema de **Gerenciamento de Manutenção Assistido por Computador (CMMS)** par
 - Fila de atribuição (delegação de OM a um técnico), aprovações, conclusões pendentes e auditoria.
 - Exportação de dados em **CSV** para planilhas (auditoria e desempenho), com formatação compatível com o Excel.
 
-### Ficha de Manutenção em PDF A4 (formulário APX-081)
+### Ficha de Manutenção em PDF A4 (formulário FM-001)
 - Gerada a partir de um **snapshot** imutável da OM no momento da ação.
 - Layout em folha única A4, com páginas adicionais somente quando há transbordo real de apontamentos ou materiais (até 4 páginas).
 - Texto simples: nenhum conteúdo do usuário é interpretado como HTML.

@@ -200,7 +200,7 @@ O CSV é gerado **no navegador** por `apps/web/src/lib/csv.ts` (exportações de
 
 ## 6. Geração de PDF (Ficha de Manutenção)
 
-A ficha em PDF A4 (formulário APX-081) é gerada por `apps/api/src/ficha/pdf.ts` com PDFKit. Controles:
+A ficha em PDF A4 (formulário FM-001) é gerada por `apps/api/src/ficha/pdf.ts` com PDFKit. Controles:
 
 | Controle | Detalhe |
 |---|---|

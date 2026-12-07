@@ -7,7 +7,7 @@ import { Brand } from "../Brand";
 import { rotuloTipo, setorDaOm } from "@/lib/rotulos";
 
 /**
- * Ficha da OM: visualização somente-leitura espelhando o formulário físico (Formulário: APX-081), frente e verso.
+ * Ficha da OM: visualização somente-leitura espelhando o formulário físico (Formulário: FM-001), frente e verso.
  * Folha branca (papel) mesmo no tema escuro, como a ficha impressa; no celular as seções empilham e as
  * tabelas rolam na horizontal. Campos sem dado no sistema ficam em branco, como no papel.
  */
@@ -116,7 +116,7 @@ export function FichaOm({ om }: { om: OmKanban }) {
 
         <div className="grid grid-cols-1 border border-slate-400 sm:grid-cols-[2fr_1fr]">
           <div className={`${cel} min-h-28`}><p className={rotulo}>Obs.:</p></div>
-          <div className={`${cel} flex min-h-28 flex-col justify-between`}><p className={rotulo}>Uso interno</p><p className="text-xs text-slate-500">Formulário: APX-081</p></div>
+          <div className={`${cel} flex min-h-28 flex-col justify-between`}><p className={rotulo}>Uso interno</p><p className="text-xs text-slate-500">Formulário: FM-001</p></div>
         </div>
       </section>
 

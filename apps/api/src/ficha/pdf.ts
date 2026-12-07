@@ -2,11 +2,11 @@ import PDFDocument from 'pdfkit';
 import type { FichaSnapshotV1 } from './schema.js';
 
 /**
- * Fase 35 (§3.5): renderiza a Ficha de Manutenção (Formulário: APX-081) a partir do snapshot. PURA: sem banco, sem relógio, sem rede.
+ * Fase 35 (§3.5): renderiza a Ficha de Manutenção (Formulário: FM-001) a partir do snapshot. PURA: sem banco, sem relógio, sem rede.
  * Fase 37: FOLHA ÚNICA (5 linhas de horas e 4 de materiais). Só há página 2 em transbordo real (teto: 4 páginas). Texto simples apenas: nada interpreta HTML.
  * Fidelidade ESTRUTURAL e TEXTUAL ao formulário físico (blocos, rótulos e ordem); não é pixel-idêntico ao FichaOm.tsx.
  */
-export const FORMULARIO = 'Formulário: APX-081';
+export const FORMULARIO = 'Formulário: FM-001';
 const MAX_PAGINAS = 4;
 const ML = 24; // margem lateral e superior
 const LARGURA = 595.28 - ML * 2;

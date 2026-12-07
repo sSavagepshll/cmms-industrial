@@ -59,7 +59,7 @@ describe('Fase 35: setorExibicao e tipo de ativo', () => {
   });
 });
 
-describe('Fase 35: PDF da ficha (APX-081)', () => {
+describe('Fase 35: PDF da ficha (FM-001)', () => {
   it('snapshot de exemplo respeita o schema estrito', () => {
     expect(fichaSnapshotV1.safeParse(snap(true)).success).toBe(true);
     expect(fichaSnapshotV1.safeParse({ ...snap(true), matricula: '123' }).success).toBe(false);
@@ -69,7 +69,7 @@ describe('Fase 35: PDF da ficha (APX-081)', () => {
     expect(buf.subarray(0, 5).toString()).toBe('%PDF-');
     expect((buf.toString('latin1').match(/\/Type \/Page\b/g) ?? []).length).toBe(1);
     const t = textoDoPdf(buf);
-    for (const r of ['Formulário: APX-081', 'OM-2026-000123', 'ORDEM DE MANUTENÇÃO', 'SERVIÇOS A EXECUTAR', 'HORAS TRABALHADAS', 'TOTAL GERAL', 'Operador Teste', 'Injeção']) {
+    for (const r of ['Formulário: FM-001', 'OM-2026-000123', 'ORDEM DE MANUTENÇÃO', 'SERVIÇOS A EXECUTAR', 'HORAS TRABALHADAS', 'TOTAL GERAL', 'Operador Teste', 'Injeção']) {
       expect(t, r).toContain(r);
     }
     expect(t).toContain('dados da abertura');
